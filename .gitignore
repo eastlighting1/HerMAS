@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+.pytest_cache
+.ruff_cache
+.venv
+config
+docs
+docs\README.md
+examples
+scripts
+src
+TempDocs
+tests
+agents.md
